@@ -17,7 +17,7 @@ I’m a Grade 12 student at Trường Trung học phổ thông Trần Phú in Ho
 
 ## Featured project
 
-**ALU Signal Lab** explores an eight-operation, 4-bit ALU. Flip individual input bits, follow the active signal path, and see how the result and status flags change.
+**4-Bit Arithmetic Logic Unit (ALU) in SystemVerilog** implements eight arithmetic, logic, and shift operations. Flip individual input bits, follow the active signal path, and see how the result and status flags change.
 
 [Try the interactive lab](https://thinh-2149.github.io/systemverilog-alu-4bit/) · [View SystemVerilog source and tests](https://github.com/Thinh-2149/systemverilog-alu-4bit)
 
