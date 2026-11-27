@@ -1,9 +1,11 @@
 # Hi, I’m Thinh 👋
 
-Welcome to my GitHub. I’m setting up this space to share small projects and keep track of what I learn along the way.
+Welcome to my GitHub. This is where I share small projects and notes on what I learn.
 
 ## Projects & notes
 
-I’ll use my repositories for experiments, project write-ups, and notes I can come back to.
+**Mini Projects** is a collection of ten browser tools for studying, everyday calculations, and exploring computing fundamentals.
 
-[Browse my repositories →](https://github.com/Thinh-2149?tab=repositories)
+[Try the demos](https://thinh-2149.github.io/mini-projects/) · [View the source code](https://github.com/Thinh-2149/mini-projects)
+
+[Browse all repositories →](https://github.com/Thinh-2149?tab=repositories)
