@@ -21,6 +21,22 @@ I’m a Grade 12 student at Trường Trung học phổ thông Trần Phú in Ho
 
 [Try the interactive lab](https://thinh-2149.github.io/systemverilog-alu-4bit/) · [View SystemVerilog source and tests](https://github.com/Thinh-2149/systemverilog-alu-4bit)
 
+## Project portfolio
+
+| Project | Source | Interactive lab |
+| --- | --- | --- |
+| 4-Bit Arithmetic Logic Unit | [Repository](https://github.com/Thinh-2149/systemverilog-alu-4bit) | [Open demo](https://thinh-2149.github.io/systemverilog-alu-4bit/) |
+| 4-Bit Up/Down Counter | [Repository](https://github.com/Thinh-2149/systemverilog-up-down-counter) | [Open demo](https://thinh-2149.github.io/systemverilog-up-down-counter/) |
+| 8-Bit PWM Generator | [Repository](https://github.com/Thinh-2149/systemverilog-pwm-generator) | [Open demo](https://thinh-2149.github.io/systemverilog-pwm-generator/) |
+| Overlapping 1011 Sequence Detector | [Repository](https://github.com/Thinh-2149/systemverilog-sequence-detector) | [Open demo](https://thinh-2149.github.io/systemverilog-sequence-detector/) |
+| 8-Bit Binary-to-BCD Converter | [Repository](https://github.com/Thinh-2149/systemverilog-binary-to-bcd) | [Open demo](https://thinh-2149.github.io/systemverilog-binary-to-bcd/) |
+| 4-Bit Unsigned Array Multiplier | [Repository](https://github.com/Thinh-2149/systemverilog-array-multiplier) | [Open demo](https://thinh-2149.github.io/systemverilog-array-multiplier/) |
+| 16×8 Synchronous Single-Port RAM | [Repository](https://github.com/Thinh-2149/systemverilog-single-port-ram) | [Open demo](https://thinh-2149.github.io/systemverilog-single-port-ram/) |
+| 8-Entry Synchronous FIFO | [Repository](https://github.com/Thinh-2149/systemverilog-synchronous-fifo) | [Open demo](https://thinh-2149.github.io/systemverilog-synchronous-fifo/) |
+| UART Transmitter and Receiver (8N1) | [Repository](https://github.com/Thinh-2149/systemverilog-uart-8n1) | [Open demo](https://thinh-2149.github.io/systemverilog-uart-8n1/) |
+| SPI Mode 0 Master | [Repository](https://github.com/Thinh-2149/systemverilog-spi-mode-0-master) | [Open demo](https://thinh-2149.github.io/systemverilog-spi-mode-0-master/) |
+| 4-Bit Educational CPU | [Repository](https://github.com/Thinh-2149/systemverilog-educational-cpu) | [Open demo](https://thinh-2149.github.io/systemverilog-educational-cpu/) |
+
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/th%E1%BB%8Bnh-ng%C3%B4-qu%E1%BB%91c-017974445/) · [Facebook](https://www.facebook.com/thinh.ngo.quoc.2149/)
