@@ -37,6 +37,21 @@ I’m a Grade 12 student at Trường Trung học phổ thông Trần Phú in Ho
 | SPI Mode 0 Master | [Repository](https://github.com/Thinh-2149/systemverilog-spi-mode-0-master) | [Open demo](https://thinh-2149.github.io/systemverilog-spi-mode-0-master/) |
 | 4-Bit Educational CPU | [Repository](https://github.com/Thinh-2149/systemverilog-educational-cpu) | [Open demo](https://thinh-2149.github.io/systemverilog-educational-cpu/) |
 
+## SystemVerilog labs V2
+
+| Project | Source | Interactive lab |
+| --- | --- | --- |
+| 4-Bit Gray Code Encoder & Decoder | [Repository](https://github.com/Thinh-2149/systemverilog-gray-code) | [Open demo](https://thinh-2149.github.io/systemverilog-gray-code/) |
+| Switch Debouncer | [Repository](https://github.com/Thinh-2149/systemverilog-switch-debouncer) | [Open demo](https://thinh-2149.github.io/systemverilog-switch-debouncer/) |
+| 4-Bit Maximal-Length LFSR | [Repository](https://github.com/Thinh-2149/systemverilog-lfsr-4bit) | [Open demo](https://thinh-2149.github.io/systemverilog-lfsr-4bit/) |
+| 4-Client Round-Robin Arbiter | [Repository](https://github.com/Thinh-2149/systemverilog-round-robin-arbiter) | [Open demo](https://thinh-2149.github.io/systemverilog-round-robin-arbiter/) |
+| Traffic-Light Controller | [Repository](https://github.com/Thinh-2149/systemverilog-traffic-light-controller) | [Open demo](https://thinh-2149.github.io/systemverilog-traffic-light-controller/) |
+| CRC-8 Encoder & Checker | [Repository](https://github.com/Thinh-2149/systemverilog-crc8-sm-bus) | [Open demo](https://thinh-2149.github.io/systemverilog-crc8-sm-bus/) |
+| Hamming(7,4) Codec | [Repository](https://github.com/Thinh-2149/systemverilog-hamming-7-4) | [Open demo](https://thinh-2149.github.io/systemverilog-hamming-7-4/) |
+| 8-Bit Unsigned Restoring Divider | [Repository](https://github.com/Thinh-2149/systemverilog-restoring-divider) | [Open demo](https://thinh-2149.github.io/systemverilog-restoring-divider/) |
+| 3-Tap Moving-Average FIR | [Repository](https://github.com/Thinh-2149/systemverilog-3-tap-fir) | [Open demo](https://thinh-2149.github.io/systemverilog-3-tap-fir/) |
+| Ready/Valid Elastic Buffer | [Repository](https://github.com/Thinh-2149/systemverilog-ready-valid-buffer) | [Open demo](https://thinh-2149.github.io/systemverilog-ready-valid-buffer/) |
+
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/th%E1%BB%8Bnh-ng%C3%B4-qu%E1%BB%91c-017974445/) · [Facebook](https://www.facebook.com/thinh.ngo.quoc.2149/)
