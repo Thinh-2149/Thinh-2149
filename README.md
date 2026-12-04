@@ -1,55 +1,36 @@
 # Ngô Quốc Thịnh
 
-**Digital IC Design · RTL Verification · Semiconductor Fundamentals**
+**Semiconductors & IC Design · CMOS Circuits · Digital RTL & FPGA**
 
-I’m a Grade 12 student at Trần Phú High School in Ho Chi Minh City, Vietnam. I design small digital circuits in SystemVerilog, write self-checking testbenches, and use waveforms to debug them. My current goal is to bring a sensor telemetry design from RTL simulation to an FPGA board.
+I’m a Grade 12 student at Trần Phú High School in Ho Chi Minh City, Vietnam. I’m studying how transistor behavior shapes CMOS circuits and how digital designs are verified and implemented. My projects use SPICE for circuit characterization and SystemVerilog for digital design.
 
-[LinkedIn](https://www.linkedin.com/in/th%E1%BB%8Bnh-ng%C3%B4-qu%E1%BB%91c-017974445/) · [Facebook](https://www.facebook.com/thinh.ngo.quoc.2149/)
+## CMOS inverter characterization
 
-## Featured projects
+![DC transfer curve from 150 ngspice samples. The output stays near 1.8 V at low input voltage and crosses Vin = Vout near 0.90 V.](assets/cmos-inverter-vtc.svg)
+
+This DC sweep uses a complementary Level-1 MOSFET model at **1.8 V and 27 °C**. The plotted data puts the switching point near **0.90 V**. I’m extending this work to compare rise and fall delays under different output loads.
+
+[Netlist](https://github.com/Thinh-2149/cmos-inverter/blob/main/reference.cir) · [Recorded CSV](https://github.com/Thinh-2149/cmos-inverter/blob/main/spice-samples.csv) · [Reproduce the experiment](https://github.com/Thinh-2149/cmos-inverter#spice-experiment)
+
+## From RTL to implementation
+
+### 4-Bit ALU Physical Design
+
+The project connects a registered ALU to an interactive floorplan and routing illustration. The RTL experiment checks all **2,048 opcode and operand combinations**. The next milestone is to run the design through an ASIC implementation flow and publish its placement and timing reports.
+
+[Project and experiment](https://github.com/Thinh-2149/alu-physical-design) · [RTL reference](https://github.com/Thinh-2149/alu-physical-design/blob/main/reference.sv)
 
 ### SPI Sensor Telemetry Hub
 
-A programmable timer samples an SPI device. An eight-byte FIFO buffers the data for a UART transmitter. The testbench checks byte ordering, queue overflow, and clearing the overflow flag. **Current evidence:** RTL simulation and synthesis workflow. **Next milestone:** FPGA bring-up.
+A programmable timer samples a device over SPI. An eight-byte FIFO buffers samples for UART output. The testbench checks ordered delivery, FIFO overflow, and recovery. The next milestone is to bring up the design on an FPGA board, starting with a known UART pattern.
 
-```mermaid
-flowchart TD
-    T["Programmable sample timer"] --> S["SPI Mode 0 capture"]
-    S --> Q["8-byte FIFO"]
-    Q --> U["UART 8N1"]
-    Q -->|"Queue full on arrival"| O["Sticky overflow flag"]
-```
+[Project](https://github.com/Thinh-2149/spi-sensor-telemetry-hub) · [SystemVerilog](https://github.com/Thinh-2149/spi-sensor-telemetry-hub/blob/main/rtl.sv) · [Testbench](https://github.com/Thinh-2149/spi-sensor-telemetry-hub/blob/main/test.sv)
 
-[Source](https://github.com/Thinh-2149/spi-sensor-telemetry-hub/blob/main/rtl.sv) · [Testbench](https://github.com/Thinh-2149/spi-sensor-telemetry-hub/blob/main/test.sv) · [Project and results](https://github.com/Thinh-2149/spi-sensor-telemetry-hub)
+## Explore the labs
 
-### Three-Stage 4-Bit CPU
-
-A small CPU with fetch, decode/execute, and writeback stages. Forwarding lets a dependent instruction use the latest accumulator value. A taken branch discards the fetched wrong-path instruction.
-
-| Testbench scenario | Expected behavior |
+| Area | Selected work |
 | --- | --- |
-| Dependent arithmetic | The next instruction reads the forwarded accumulator. |
-| Taken branch | A wrong-path instruction never retires. |
-| Countdown loop | The conditional branch exercises both outcomes. |
+| **Devices and mixed-signal** | [Diode I–V Sweep](https://github.com/Thinh-2149/diode-iv-sweep) and [MOSFET Curve Tracer](https://github.com/Thinh-2149/mosfet-curve-tracer) for device behavior, and [SAR ADC Linearity](https://github.com/Thinh-2149/sar-adc-linearity) for an idealized converter model and RTL reference experiment. |
+| **Digital logic and verification** | [Three-Stage 4-Bit CPU](https://github.com/Thinh-2149/three-stage-4-bit-cpu) for forwarding and branch flush, and [Dual-Clock FIFO](https://github.com/Thinh-2149/dual-clock-fifo) for Gray-coded pointers and clock-domain crossing, and [Triggered Logic Analyzer](https://github.com/Thinh-2149/triggered-logic-analyzer) for pre-trigger capture and buffer wraparound. |
 
-[Source](https://github.com/Thinh-2149/three-stage-4-bit-cpu/blob/main/rtl.sv) · [Testbench](https://github.com/Thinh-2149/three-stage-4-bit-cpu/blob/main/test.sv) · [Project and results](https://github.com/Thinh-2149/three-stage-4-bit-cpu)
-
-### Triggered Logic Analyzer
-
-A circular buffer captures four digital channels around a selected edge. It outputs a 16-sample window in chronological order. Tests exercise buffer wraparound and a trigger on the wrong channel.
-
-| Capture window | Before the edge | Trigger edge | After the edge |
-| --- | ---: | ---: | ---: |
-| Output indexes | 0–7 | 8 | 9–15 |
-| Samples | 8 | 1 | 7 |
-
-[Source](https://github.com/Thinh-2149/triggered-logic-analyzer/blob/main/rtl.sv) · [Verification workflow](https://github.com/Thinh-2149/triggered-logic-analyzer/actions/workflows/verify.yml) · [Project and results](https://github.com/Thinh-2149/triggered-logic-analyzer)
-
-## Lab collections
-
-| Area | Start here |
-| --- | --- |
-| Digital design | [4-Bit ALU](https://github.com/Thinh-2149/4-bit-alu) for carry and signed overflow, [Dual-Clock FIFO](https://github.com/Thinh-2149/dual-clock-fifo) for Gray-coded pointers and clock-domain crossing, and [Scan Chain Register Bank](https://github.com/Thinh-2149/scan-chain-registers) for serial scan. |
-| Semiconductor fundamentals | [CMOS Inverter](https://github.com/Thinh-2149/cmos-inverter) for an ngspice transfer curve, [SAR ADC Controller](https://github.com/Thinh-2149/sar-adc-controller) for digital conversion control, and [4-Bit ALU Physical Design](https://github.com/Thinh-2149/alu-physical-design) for an illustrated placement and routing exercise. |
-
-[Browse the full repository list](https://github.com/Thinh-2149?tab=repositories)
+[All repositories](https://github.com/Thinh-2149?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/th%E1%BB%8Bnh-ng%C3%B4-qu%E1%BB%91c-017974445/) · [Facebook](https://www.facebook.com/thinh.ngo.quoc.2149/)
