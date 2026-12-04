@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="326" viewBox="0 0 760 326" role="img" aria-labelledby="title desc">
+<title id="title">CMOS inverter DC transfer characteristic</title>
+<desc id="desc">The 150 ngspice samples show Vout near 1.8 volts at low Vin, then a sharp transition near 0.9 volts.</desc>
+<rect width="760" height="326" rx="14" fill="#101e27"/>
+<g font-family="system-ui, sans-serif">
+<text x="28" y="34" fill="#f1f7fa" font-size="23" font-weight="700">CMOS inverter · DC transfer</text>
+<text x="28" y="58" fill="#b9cbd4" font-size="15">ngspice Level-1 model · VDD 1.8 V · 27 °C</text>
+<g fill="#becfd8" font-size="14"><path d="M89 85V261M89 261H709" stroke="#243a45"/><text x="89" y="286" text-anchor="middle">0.0</text><text x="77" y="265" text-anchor="end">0.0</text>
+<path d="M192.33333333333331 85V261M89 231.66666666666666H709" stroke="#243a45"/><text x="192.33333333333331" y="286" text-anchor="middle">0.3</text><text x="77" y="235.66666666666666" text-anchor="end">0.3</text>
+<path d="M295.66666666666663 85V261M89 202.33333333333334H709" stroke="#243a45"/><text x="295.66666666666663" y="286" text-anchor="middle">0.6</text><text x="77" y="206.33333333333334" text-anchor="end">0.6</text>
+<path d="M399 85V261M89 173H709" stroke="#243a45"/><text x="399" y="286" text-anchor="middle">0.9</text><text x="77" y="177" text-anchor="end">0.9</text>
+<path d="M502.3333333333333 85V261M89 143.66666666666669H709" stroke="#243a45"/><text x="502.3333333333333" y="286" text-anchor="middle">1.2</text><text x="77" y="147.66666666666669" text-anchor="end">1.2</text>
+<path d="M605.6666666666666 85V261M89 114.33333333333334H709" stroke="#243a45"/><text x="605.6666666666666" y="286" text-anchor="middle">1.5</text><text x="77" y="118.33333333333334" text-anchor="end">1.5</text>
+<path d="M709 85V261M89 85H709" stroke="#243a45"/><text x="709" y="286" text-anchor="middle">1.8</text><text x="77" y="89" text-anchor="end">1.8</text></g>
+<path d="M89 85V261H709" fill="none" stroke="#a8bbc4"/>
+<path d="M89 261L709 85" fill="none" stroke="#889ca7" stroke-width="1.5" stroke-dasharray="5 6"/>
+<path d="M89.00 85.00 L92.44 85.00 L95.89 85.00 L102.78 85.00 L106.22 85.00 L109.67 85.00 L113.11 85.00 L116.56 85.00 L123.44 85.00 L126.89 85.00 L130.33 85.00 L133.78 85.00 L137.22 85.00 L144.11 85.00 L147.56 85.00 L151.00 85.00 L154.44 85.00 L161.33 85.00 L164.78 85.00 L168.22 85.00 L171.67 85.00 L175.11 85.00 L182.00 85.00 L185.44 85.00 L188.89 85.00 L192.33 85.00 L195.78 85.00 L202.67 85.00 L206.11 85.00 L209.56 85.00 L213.00 85.00 L216.44 85.00 L223.33 85.00 L226.78 85.00 L230.22 85.00 L233.67 85.00 L237.11 85.00 L244.00 85.00 L247.44 85.01 L250.89 85.02 L254.33 85.05 L261.22 85.15 L264.67 85.22 L268.11 85.30 L271.56 85.40 L275.00 85.51 L281.89 85.79 L285.33 85.95 L288.78 86.13 L292.22 86.33 L295.67 86.55 L302.56 87.05 L306.00 87.34 L309.44 87.64 L312.89 87.98 L316.33 88.34 L323.22 89.16 L326.67 89.61 L330.11 90.10 L333.56 90.63 L337.00 91.21 L343.89 92.49 L347.33 93.21 L350.78 93.98 L354.22 94.83 L361.11 96.74 L364.56 97.84 L368.00 99.04 L371.44 100.38 L374.89 101.86 L381.78 105.46 L385.22 107.71 L388.67 110.42 L392.11 113.88 L395.56 118.86 L402.44 227.04 L405.89 232.11 L409.33 235.58 L412.78 238.30 L416.22 240.54 L423.11 244.14 L426.56 245.62 L430.00 246.96 L433.44 248.16 L436.89 249.26 L443.78 251.17 L447.22 252.02 L450.67 252.79 L454.11 253.51 L461.00 254.79 L464.44 255.37 L467.89 255.90 L471.33 256.39 L474.78 256.84 L481.67 257.66 L485.11 258.02 L488.56 258.36 L492.00 258.66 L495.44 258.95 L502.33 259.45 L505.78 259.67 L509.22 259.87 L512.67 260.05 L516.11 260.21 L523.00 260.49 L526.44 260.60 L529.89 260.70 L533.33 260.78 L536.78 260.85 L543.67 260.95 L547.11 260.98 L550.56 260.99 L554.00 261.00 L560.89 261.00 L564.33 261.00 L567.78 261.00 L571.22 261.00 L574.67 261.00 L581.56 261.00 L585.00 261.00 L588.44 261.00 L591.89 261.00 L595.33 261.00 L602.22 261.00 L605.67 261.00 L609.11 261.00 L612.56 261.00 L616.00 261.00 L622.89 261.00 L626.33 261.00 L629.78 261.00 L633.22 261.00 L636.67 261.00 L643.56 261.00 L647.00 261.00 L650.44 261.00 L653.89 261.00 L660.78 261.00 L664.22 261.00 L667.67 261.00 L671.11 261.00 L674.56 261.00 L681.44 261.00 L684.89 261.00 L688.33 261.00 L691.78 261.00 L695.22 261.00 L702.11 261.00 L705.56 261.00 L709.00 261.00" fill="none" stroke="#68e1c2" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="463" y="150" width="203" height="27" rx="5" fill="#101e27"/>
+<path d="M405 173L459 164" fill="none" stroke="#d4e5eb"/>
+<circle cx="399" cy="173" r="5" fill="#101e27" stroke="#e5f2f5" stroke-width="2"/>
+<text x="472" y="169" fill="#e5f2f5" font-size="14">Vin = Vout near 0.90 V</text>
+<text x="399" y="310" fill="#e5f2f5" font-size="15" text-anchor="middle">Input voltage, Vin (V)</text>
+<text x="33" y="171" fill="#e5f2f5" font-size="15" text-anchor="middle" transform="rotate(-90 33 171)">Output voltage, Vout (V)</text>
+</g></svg>
