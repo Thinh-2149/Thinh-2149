@@ -30,6 +30,8 @@ A programmable timer samples a device over SPI. An eight-byte FIFO buffers sampl
 
 [Semiconductor lab portal](https://thinh-2149.github.io/semiconductor-labs/) · [Circuit models and results](https://github.com/Thinh-2149/semiconductor-labs)
 
+[Digital Design Labs](https://github.com/Thinh-2149/digital-design-labs) · [Arithmetic and DSP demos](https://thinh-2149.github.io/digital-design-labs/)
+
 | Area | Selected work |
 | --- | --- |
 | **Devices and mixed-signal** | [Diode I–V Sweep](https://github.com/Thinh-2149/semiconductor-labs/tree/main/labs/diode-iv-sweep) and [MOSFET Curve Tracer](https://github.com/Thinh-2149/semiconductor-labs/tree/main/labs/mosfet-curve-tracer) for device behavior, and [SAR ADC Linearity](https://github.com/Thinh-2149/semiconductor-labs/tree/main/labs/sar-adc-linearity) for an idealized converter model and RTL reference experiment. |
